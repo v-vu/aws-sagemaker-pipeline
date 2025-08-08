@@ -1,0 +1,7 @@
+{
+  "project": "customer-churn-sagemaker",
+  "region": "us-east-1",
+  "pipeline_name": "churn-pipeline",
+  "instance_type": "ml.m5.xlarge",
+  "instance_count": 1
+}
